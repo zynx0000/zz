@@ -11,3 +11,9 @@
 body {
     font-family: "Sixtyfour Convergence", sans-serif;
 }
+.header {
+    display: flex;
+    justify-content: space-between;
+    background: #eee;
+    padding: 1rem;
+}
